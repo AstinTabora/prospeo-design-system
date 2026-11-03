@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../_ds_bundle.js"></script>
+  <style>body{margin:0;background:#0a0a0a;}a{color:#FF0000;}a:hover{color:#D80125;}</style>
+  <script>window.OM_SCENES = '[{"name":"US team","dur":1.6,"desc":"Centered glass bar enters: team icon + US team of 5+"},{"name":"Obscure companies","dur":2.2,"desc":"Bar grows: store icon + Niche & small companies"},{"name":"Renewal date","dur":1.8,"desc":"Bar grows: calendar icon + Renewal date tracked"},{"name":"Good choice","dur":3.5,"desc":"Seamless logo + green Good choice pill; exit"}]';</script>
+  <script>window.OM_PLAYBACK = '{"mode":"loop"}';</script>
+  <script>window.TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "motionEditor": true,
+    "backdrop": "Footage",
+    "glass": 62,
+    "version": "Bar"
+  }/*EDITMODE-END*/;</script>
+</helmet>
+<x-import component-from-global-scope="SampleUApp" from="./animations-v3.jsx ./tweaks-panel.jsx ./motion-kit.jsx ./sample-u.jsx" style="position:fixed;inset:0;" hint-size="100%,100vh"></x-import>
+</x-dc>
+</body>
+</html>

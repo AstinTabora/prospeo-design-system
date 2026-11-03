@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../_ds_bundle.js"></script>
+  <style>body{margin:0;background:#F7F7F8;}a{color:#0F0F10;}a:hover{color:#FF0000;}</style>
+</helmet>
+<div style="font-family:'General Sans',Inter,system-ui,sans-serif;color:#0F0F10;max-width:1280px;margin:0 auto;padding:64px 40px 96px;display:flex;flex-direction:column;gap:72px">
+
+  <header style="display:flex;flex-direction:column;gap:16px">
+    <span style="font:500 13px/1 Inter,sans-serif;color:#5D6265;letter-spacing:0.06em;text-transform:uppercase">Brand kit · v1.0 · Oct 2026</span>
+    <h1 style="margin:0;font-size:64px;font-weight:500;letter-spacing:-0.025em;line-height:1.05">Prospeo motion kit</h1>
+    <p style="margin:0;max-width:760px;font:400 18px/1.55 Inter,sans-serif;color:#494D50;text-wrap:pretty">On-screen graphics for long-form YouTube edits, built at 1920×1080 with transparent backgrounds. Every approved sample below is a live, timeline-editable template with a matching After Effects export. Previews sit over the speaker footage; exports render on transparent.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a href="#rules" style="font:500 14px/1 Inter,sans-serif;text-decoration:none;background:#FFFFFF;border:1px solid #EAEBEC;border-radius:999px;padding:10px 16px">Rules</a>
+      <a href="#gallery" style="font:500 14px/1 Inter,sans-serif;text-decoration:none;background:#FFFFFF;border:1px solid #EAEBEC;border-radius:999px;padding:10px 16px">Approved samples</a>
+      <a href="#ae" style="font:500 14px/1 Inter,sans-serif;text-decoration:none;background:#FFFFFF;border:1px solid #EAEBEC;border-radius:999px;padding:10px 16px">After Effects export</a>
+      <a href="Longform reference legacy.dc.html" style="font:500 14px/1 Inter,sans-serif;text-decoration:none;background:#FFFFFF;border:1px solid #EAEBEC;border-radius:999px;padding:10px 16px">Legacy longform reference</a>
+    </div>
+  </header>
+
+  <section id="rules" style="display:flex;flex-direction:column;gap:24px">
+    <h2 style="margin:0;font-size:36px;font-weight:500;letter-spacing:-0.02em">Rules</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px">
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px">
+        <span style="font-size:22px;font-weight:500">Easing · house curve</span>
+        <div style="display:flex;gap:20px;align-items:center">
+          <svg viewBox="0 0 120 120" width="120" height="120" style="flex-shrink:0;background:#F7F7F8;border-radius:12px"><path d="M10 110 C 70 110, 10 10, 110 10" fill="none" stroke="#0F0F10" stroke-width="2.5" stroke-linecap="round"></path><circle cx="70" cy="110" r="3.5" fill="#FF0000"></circle><circle cx="10" cy="10" r="3.5" fill="#FF0000"></circle><path d="M10 110 L70 110 M110 10 L10 10" stroke="#FF0000" stroke-width="1" stroke-dasharray="3 3"></path></svg>
+          <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50"><code style="font-family:ui-monospace,monospace;color:#0F0F10">cubic-bezier(0.6, 0, 0, 1)</code><br>Every move, fade, grow and count-up uses it (<code style="font-family:ui-monospace,monospace">EASE_SHARP</code>). In AE: bezier keys, 60% out-influence, 100% in-influence. No bounces, no springs.</div>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">White glass · black glass</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:6px">
+          <span><b style="font-weight:500;color:#0F0F10">White glass</b>: white fill at 54–78% (Tweaks slider) with a 24px backdrop blur. Dark text.</span>
+          <span><b style="font-weight:500;color:#0F0F10">Black glass</b>: black fill at 25% with a 24px backdrop blur. White text and icons.</span>
+          <span>Both: a thin 2px white gradient edge that shines top-left → bottom-right and follows the corner radius, with a soft shadow <code style="font-family:ui-monospace,monospace">0 24 64</code> at 22% black.</span>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Icons · 2D stroke, draw-on</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50">Use <code style="font-family:ui-monospace,monospace">StrokeIcon</code> on a 24-unit grid with a 1.1–1.6 stroke. Round caps and joins. The icon is the same colour as its text. Sub-paths draw on in sequence with a 0.35 lag. Grey resting icons darken when their row reveals. Never use 3D coins, textured tiles or icons overlaid on a coin. Logos (Seamless AI, Prospeo) stay 2D with a simple pop.</div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Layout zones</span>
+        <div style="position:relative;aspect-ratio:16/9;background:#3A3D3F;border-radius:12px;overflow:hidden">
+          <div style="position:absolute;left:5%;top:30%;width:22%;height:40%;border:1.5px dashed #FFFFFF;border-radius:8px"></div>
+          <div style="position:absolute;right:5%;top:30%;width:22%;height:40%;border:1.5px dashed #FFFFFF;border-radius:8px"></div>
+          <div style="position:absolute;left:25%;right:25%;bottom:8%;height:14%;border:1.5px dashed #FF6B6B;border-radius:8px"></div>
+          <div style="position:absolute;left:38%;top:18%;width:24%;height:62%;background:#47494B;border-radius:40% 40% 8px 8px"></div>
+        </div>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50">Floating graphics sit beside the speaker, 96px from the left or right edge. Lower thirds are always horizontally centred, 90px off the bottom. Fullscreen cards are centred.</div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Reveal behaviour</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:6px">
+          <span>Cascade top → bottom with overlapping starts: the next element starts before the previous one finishes.</span>
+          <span>Inner elements rise further and slower (56px, 0.65s) than their card (24px, 0.4s).</span>
+          <span>Boxes size to their content and grow in one continuous animation as items appear. Never pre-render grey placeholder rows.</span>
+          <span>Counters use fixed-width digit slots so boxes never jitter.</span>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Impact · price hits</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50">When a cost lands, the row shakes subtly (7px, 3 cycles, 0.42s, decaying). The figure and its grey row tint red over 0.2s, hold, then fade back to ink over 0.6s. Red (<code style="font-family:ui-monospace,monospace">#FF0000</code>) is reserved for punchline numbers and brand marks. Positive states (subscribed, good fit) use green.</div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Type</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50">General Sans: labels and titles at 500 with −2% tracking; big stats at 400 (regular); capitalise single-word verdicts (BUY / SKIP). Typing reveals pause between phrases. Word reveals snap with no opacity easing.</div>
+      </div>
+
+      <div style="background:#0F0F10;color:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Never</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#C9CDD0;display:flex;flex-direction:column;gap:6px">
+          <span>Rubber-stamp labels that slam down at an angle.</span>
+          <span>Title bars inside graphics. The editor adds titles.</span>
+          <span>Breathing, bobbing or slow-zoom idle loops.</span>
+          <span>The same glass list-card look on consecutive cues. Vary the format.</span>
+          <span>Dot-grid plates behind fullscreen graphics.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="display:flex;flex-direction:column;gap:24px">
+    <h2 style="margin:0;font-size:36px;font-weight:500;letter-spacing:-0.02em">Approved samples</h2>
+    <p style="margin:0;font:400 16px/1.55 Inter,sans-serif;color:#494D50;max-width:760px">Each opens with the timeline editor and Tweaks (backdrop, layout, glass opacity). Duplicate a sample and re-cue it for new dialogue.</p>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <span style="font:500 13px/1 Inter,sans-serif;color:#5D6265;letter-spacing:0.06em;text-transform:uppercase">Fullscreen</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
+        <a href="Sample B - Contact record.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">B · video export</span><span style="font-size:20px;font-weight:500">Contact record</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Two lead cards, stroke phone/email icons, credit pills outside the box.</span></a>
+        <a href="Sample I - Real cost list.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">I · AE export</span><span style="font-size:20px;font-weight:500">Real cost list</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Add-ons arrive one by one; the card grows; price hits shake and tint red. Fullscreen + half screen.</span></a>
+        <a href="Sample Q - YouTube subscribe.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Q · AE export</span><span style="font-size:20px;font-weight:500">YouTube subscribe</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Channel card cascades in; the cursor clicks Subscribe; pills turn green.</span></a>
+        <a href="Sample T - Bounce rate.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">T · AE export (Lanes v2)</span><span style="font-size:20px;font-weight:500">Bounce rate</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Seamless AI 37% vs Prospeo 2%. Emails fly into the inbox, and the inbox wiggles on arrival.</span></a>
+        <a href="Sample W - Segment titles.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">W · AE export ×3</span><span style="font-size:20px;font-weight:500">Segment titles</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Black-glass chapter rail: Pricing → Data quality → Contract.</span></a>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <span style="font:500 13px/1 Inter,sans-serif;color:#5D6265;letter-spacing:0.06em;text-transform:uppercase">Floating · beside the speaker</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
+        <a href="Sample P - 50 forever.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">P · AE export</span><span style="font-size:20px;font-weight:500">50 credits forever</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Count-up finishes first, then the box widens for the "a month" and "forever" pills.</span></a>
+        <a href="Sample R - Obscure industries and small companies.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">R · AE export</span><span style="font-size:20px;font-weight:500">Obscure industries · small companies</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Left/right glass pair, large stroke icon with a label below.</span></a>
+        <a href="Sample S - Domain reputation.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">S · AE export</span><span style="font-size:20px;font-weight:500">Domain reputation</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Reputation chips away to "Poor". Floating + lower third.</span></a>
+        <a href="Sample X - Downsides list.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">X · AE export</span><span style="font-size:20px;font-weight:500">Downsides list</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Stacked glass pills, each with an icon and a line.</span></a>
+        <a href="Sample Y - Accuracy stats.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Y · AE export</span><span style="font-size:20px;font-weight:500">Accuracy stats</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Black-glass stat pills. 75% / 62% count up in fixed-width slots.</span></a>
+        <a href="Sample Z - Buy or skip.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Z · AE export</span><span style="font-size:20px;font-weight:500">Buy or skip</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">White glass BUY on the left, black glass SKIP on the right. Text only.</span></a>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <span style="font:500 13px/1 Inter,sans-serif;color:#5D6265;letter-spacing:0.06em;text-transform:uppercase">Lower third · centred</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
+        <a href="Sample U - Seamless good fit.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">U · AE export (Bar)</span><span style="font-size:20px;font-weight:500">Seamless good fit</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Three criteria chained to a Seamless AI box with a green check.</span></a>
+        <a href="Sample V - Better options.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">V · AE export</span><span style="font-size:20px;font-weight:500">Better options</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Black glass at 25%, white text, pastel mystery logos with question marks.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ae" style="display:flex;flex-direction:column;gap:16px">
+    <h2 style="margin:0;font-size:36px;font-weight:500;letter-spacing:-0.02em">After Effects export</h2>
+    <div style="background:#FFFFFF;border-radius:24px;padding:28px;font:400 15px/1.6 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:8px;max-width:880px">
+      <span>Every AE-exported sample has a build script in <code style="font-family:ui-monospace,monospace;color:#0F0F10">after-effects/src/</code>. It is assembled with the shared runtime <code style="font-family:ui-monospace,monospace;color:#0F0F10">after-effects/lib/prospeo-ae-runtime.jsx</code> into one <code style="font-family:ui-monospace,monospace;color:#0F0F10">.prospeo-ae.jsx</code> file. That file builds editable shape and text layers, sharp-eased keyframes, sliders and glass in AE, and carries transparent preview frames for the watcher app.</span>
+      <span>The recipe, the gotchas and the assembler live in <code style="font-family:ui-monospace,monospace;color:#0F0F10">after-effects/EXPORT.md</code> and <code style="font-family:ui-monospace,monospace;color:#0F0F10">after-effects/tools/assemble.js</code>.</span>
+    </div>
+  </section>
+</div>
+</x-dc>
+</body>
+</html>

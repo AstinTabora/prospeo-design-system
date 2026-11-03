@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../_ds_bundle.js"></script>
+  <style>body{margin:0;background:#0a0a0a;}a{color:#FF0000;}a:hover{color:#D80125;}</style>
+  <script>window.OM_SCENES = '[{"name":"Enter","dur":1.4,"desc":"Plate glows; glass element enters; icon draws on"},{"name":"Title","dur":2.6,"desc":"Segment title reveals word by word; hold"},{"name":"Exit","dur":0.8,"desc":"Contents clear; plate holds"}]';</script>
+  <script>window.OM_PLAYBACK = '{"mode":"loop"}';</script>
+  <script>window.TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "motionEditor": true,
+    "backdrop": "Footage",
+    "glass": 25,
+    "layout": "Chapter rail",
+    "segment": "3 · Contract",
+    "titleCase": "Sentence",
+    "plate": "Gradient"
+  }/*EDITMODE-END*/;</script>
+</helmet>
+<x-import component-from-global-scope="SampleWApp" from="./animations-v3.jsx ./tweaks-panel.jsx ./motion-kit.jsx ./sample-w.jsx" style="position:fixed;inset:0;" hint-size="100%,100vh"></x-import>
+</x-dc>
+</body>
+</html>
