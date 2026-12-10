@@ -32,7 +32,7 @@ Each motion sample can ship as a single ExtendScript file that rebuilds it in AE
 - **Icon strokes:** use the same 24-grid widths as `StrokeIcon`. If they read heavy in AE, drop ~15% (e.g. 1.4 → 1.2).
 
 ## Added with the UpLead episode
-- **Builds:** twelve more under `src/`, one per graphic in the UpLead table of **Motion kit**. Wrapped with `lib/prospeo-ae-runtime.jsx` by `wrapExport`, each reproduces its delivered `.prospeo-ae.jsx` byte for byte after the meta header.
+- **Builds:** twelve more under `src/`, one per graphic in the **Approved graphics: UpLead episode** table of `templates/motion-artifact/README.md`. Wrapped with `lib/prospeo-ae-runtime.jsx` by `wrapExport`, each reproduces its delivered `.prospeo-ae.jsx` byte for byte after the meta header.
 - **Runtime:** the edge-shine path expression names its loop point `SP` (it was `P`). All twelve exports were assembled and imported with this version.
 - **Icons:** most of these builds carry their glyphs as `ICON_DATA` (the `svgToAE` output for each `STROKE_ICONS` glyph) drawn by a local `iconFromData`, with a `Draw` slider per icon layer.
 - **Fill animator:** each word is its own text layer with a text animator holding one Fill Color property, keyed from the colour to white from 0.12s to 0.42s after the word's rise starts (`just-a-lead-finder-fullscreen`).

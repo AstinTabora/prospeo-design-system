@@ -68,7 +68,7 @@ Example: `Commit to a [calendar graphic] full year`.
 
 | Term | Meaning |
 | --- | --- |
-| Logo | The reviewed product's app icon (`Motion/uplead-logo.png` for UpLead). |
+| Logo | The reviewed product's app icon (`templates/motion-kit/assets/uplead-logo.png` for UpLead). |
 | Person icon, user silhouette | A head-and-shoulders silhouette on a section-tint disc, a different tint per person. |
 | Credits icon | The `coin` stroke glyph. |
 | Check, X | A green check or a red X. On request the X sits on Red glass. |
@@ -83,3 +83,35 @@ No boxes
 ```
 
 These four lines are the proven shape: the spoken line in quotes, a layout word, a surface, and a sample count. Add a line only for an exception: a layout idea with brackets, exact numbers or names, or the words an element should land on.
+
+## Token names
+
+The token names used on this page and their values. The names come from the Prospeo design system's `tokens.json`; the repository's `readme.md` states the same values directly.
+
+| Token | Value |
+| --- | --- |
+| `white` | `#ffffff` |
+| `ink` | `#0f0f10` |
+| `red-hover` | `#d80125` |
+| `glass-white` | `rgba(255, 255, 255, 0.78)` |
+| `glass-black` | `rgba(0, 0, 0, 0.25)` |
+| `red-glass-dark` | `#3d1517` |
+| `red-glass-dark-ink` | `#ffb3b5` |
+| `red-glass-dark-border` | `rgba(255, 0, 0, 0.35)` |
+| `red-glass-light-a` | `#fff1f1` |
+| `red-glass-light-b` | `#ffdfe1` |
+| `red-glass-light-border` | `rgba(216, 1, 37, 0.28)` |
+| `red-muted` | `#c2474b` |
+| `dim-on-dark` | `#86888b` |
+| `shadow-text` | `0 2px 14px rgba(0,0,0,0.35)` (a text shadow) |
+| `shadow-tag` | `0 1px 2px rgba(15,15,16,0.08), 0 8px 20px rgba(0,0,0,0.22)` |
+| `shadow-tag-red` | `0 1px 2px rgba(15,15,16,0.06), 0 8px 20px rgba(216,1,37,0.18)` |
+| `blur-glass` | `24px` |
+| `radius-motion-card` | `32px` |
+| `edge-floating` | `96px` |
+| `lower-third-bottom` | `90px` |
+| `shake` | `7px` |
+| `dur-shake` | `0.42s` |
+| `dur-fill-delay` | `0.12s` |
+| `dur-fill` | `0.3s` |
+| `dur-flash-out` | `0.7s` |
