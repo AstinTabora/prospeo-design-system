@@ -192,7 +192,7 @@
       "  if (s < sh) return [-w/2, h/2 - r - s]; s -= sh;\n" +
       "  return arc(-w/2 + r, -h/2 + r, Math.PI, s / q); }\n" +
       "var n = Math.max(8, Math.ceil(tot / 3)), pts = [];\n" +
-      "for (var i = 0; i <= n; i++) { var P = pt(-back + tot * i / n); pts.push(" + (tl ? "P" : "[-P[0], -P[1]]") + "); }\n" +
+      "for (var i = 0; i <= n; i++) { var SP = pt(-back + tot * i / n); pts.push(" + (tl ? "SP" : "[-SP[0], -SP[1]]") + "); }\n" +
       "createPath(pts, [], [], false);";
     p.property("ADBE Vector Shape").expression = body;
     var st = v.addProperty("ADBE Vector Graphic - Stroke");

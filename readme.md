@@ -23,7 +23,14 @@ Prospeo is a B2B sales-intelligence platform: find and enrich verified contact d
 
 ## VISUAL FOUNDATIONS
 - **Colour:** neutral-first. A **cool grey ramp** (`--gray-100…1000`, with a slight blue cast) handles all text, borders and icons. **Brand red `#FF0000`** appears on the logo, the single primary CTA, active tabs, focus rings and, in motion, the punchline number; `#D80125` is its hover. Status uses soft-bg/strong-text pairs (`--status-*`). Badges use 10 hue families. Each product area has a section accent (Find blue, Engage orange, Close green, Connect purple). Red is never a section colour. In motion, positive states (subscribed, good fit, verified) are green, never red.
-- **Type:** **Inter** for all product UI, at weights **400 and 500 only**. The scale is compact: body 14, table cells 13, captions 12, micro 11, page titles 20–22. Tracking gets slightly negative as size grows. Use tabular figures for data. **General Sans** is the display face for motion only: labels and titles at 500 with −2% tracking, big stats at 400.
+  - **Red glass** is the named style for a bad-state tag or badge (the X on a missing feature, a cost tag, a lock). It is a solid tag, not a blurred card.
+  - **Red glass (dark)**, on black glass or straight on footage: fill `#3D1517`, content `#FFB3B5`, 1.5px border `rgba(255,0,0,.35)`, shadow `0 1px 2px rgba(15,15,16,.08), 0 8px 20px rgba(0,0,0,.22)`.
+  - **Red glass (light)**, on white glass: gradient `#FFF1F1` to `#FFDFE1`, content `#D80125`, 1.5px border `rgba(216,1,37,.28)`, shadow `0 1px 2px rgba(15,15,16,.06), 0 8px 20px rgba(216,1,37,.18)`.
+  - **Red on black glass:** a figure or label that turns bad uses soft red `#FF6B6E` where pure red reads too harsh; strike lines and small X badges use muted red `#C2474B`; a struck-out label dims from white to `#86888B`; positive marks are `#5FD48C`. Pure red on black glass is still approved in Tool sprawl.
+  - **Captions on black glass:** `#E1E2E3`, or `#C9CDD0` as used throughout the UpLead episode.
+  - **Person avatars:** a silhouette on a section-tint disc, silhouette colours `#98C3F6` (blue), `#8FD6AC` (green), `#D3A9EC` (purple), `#F6C47E` (orange), `#E3CF4F` (yellow).
+  - **Red tint flash fills:** `rgba(255,70,70,.16)` on black glass, `rgba(216,1,37,.14)` on white glass.
+- **Type:** **Inter** for all product UI, at weights **400 and 500 only**. The scale is compact: body 14, table cells 13, captions 12, micro 11, page titles 20–22. Tracking gets slightly negative as size grows. Use tabular figures for data. **General Sans** is the display face for motion only: labels and titles at 500 with −2% tracking, big stats at 400. After Effects has only General Sans Regular, Medium and Semibold installed, so the UpLead episode sets stats in Regular (400). Semibold is for spaced-caps labels only.
 - **Spacing:** 4px grid with 2/6/10 half-steps. App layout: sidebar 248px (60 collapsed), header 56, toolbar 48, table rows 44, controls 24/28/32/36.
 - **Radii:** 4 for micro elements and tags, **6 for every control**, **8 for cards and panels**, 10 for dialogs, 12 for menus, pill for avatars, dots and badges. Motion cards are rounder: 32–40, with pills at 0.3× height.
 - **Borders over shadows (app):** crisp 1px cool-grey hairlines do the structural work. Shadows are light and layered, reserved for menus, dialogs and overlays.
@@ -33,6 +40,7 @@ Prospeo is a B2B sales-intelligence platform: find and enrich verified contact d
   - **Black glass:** black fill at 25% with a 24px backdrop blur, white text and white icons.
   - Both get a thin **2px white gradient edge** that shines top-left → bottom-right and follows the corner radius, plus a `0 24 64` shadow at 22% black.
   - Blur is used only in motion, never in the app.
+- **No box (motion):** white text and stroke icons may sit straight on footage with a text shadow of `0 2px 14px rgba(0,0,0,.35)`, wider on very large type.
 - **States (app):** hover is one step darker on fill or border. Focus is a 3px soft ring. Icons are stroke at rest and filled when active.
 - **Backgrounds:** flat surfaces in the app. Motion graphics render on **transparent**. Design previews sit on the **speaker footage** backdrop (`templates/motion-kit/assets/footage-backdrop.png`). Fullscreen graphics have no dot-grid plates.
 - **Motion (video):** see `guidelines/motion-*.html` and `templates/motion-kit/Motion Kit.dc.html`.
@@ -43,18 +51,28 @@ Prospeo is a B2B sales-intelligence platform: find and enrich verified contact d
   - **Price hits:** a subtle shake (7px, 3 cycles, 0.42s, decaying) plus a red tint on the figure and its row, which fades back to ink.
   - **Counters:** count-up numbers use fixed-width digit slots.
   - **Text:** typing reveals pause between phrases. Word reveals snap with no opacity easing.
+  - **Word cascade:** each word rises 40px with a fade, 70ms after the one before. Rows and items cascade 80 to 100ms apart. Approved alongside the snap reveal.
+  - **Typewriter:** a constant 20 characters a second, no cursor; the box holds its full size from the first frame. Approved alongside phrase-pause typing, and the one exception to growing boxes.
+  - **Fill animator:** each word starts in a named colour, usually red, and fades to white over 0.3s, starting 0.12s after its rise begins. In After Effects, a Fill Color text animator.
+  - **Haptic:** the price-hit shake (7px, 3 cycles, 0.42s) on anything that turns bad, starting about 0.3s after it lands.
+  - **Red tint flash:** with the haptic, a 20px-radius highlight comes in over 0.15s, holds 0.15s and fades over 0.7s.
+  - **Strike-out:** on black glass, a muted red line draws left to right through a label while the label dims.
+  - **Logos and badges** in new graphics enter with position and opacity only, no scale. The pop remains in older approved samples.
+  - **No empty waits:** if there is a visible pause before the next element, start it earlier.
   - **Never:** rubber-stamp labels, breathing or bobbing idle loops, or a slow overall zoom.
 - **Layout (video):** one graphic at a time.
-  - **Floating:** graphics sit beside the speaker, 96px from the left or right edge.
+  - **Floating:** graphics sit beside the speaker, 96px from the left or right edge. Every floating graphic in the UpLead episode sits on the right.
   - **Lower thirds:** always **horizontally centred**, 90px off the bottom.
   - **Fullscreen:** cards are centred.
   - **Variety:** don't repeat the same card look on consecutive cues.
+  - **Widths:** a group of same-level boxes shares one width.
 - **Scrollbars:** hidden at rest; the thumb fades in on container hover.
 
 ## ICONOGRAPHY
 - **Product icons:** Prospeo's own line set, `window.Icons` in `assets/icons/prospeo-icons.js`. Glyphs use `currentColor` stroke at an optical 1.33px, round caps and joins, on 16- or 24-unit grids. Sidebar nav icons have filled twins for the active state.
 - The app optionally prefers **HugeIcons (stroke-rounded)** for empty-state glyphs if `window.HugeiconsReact` is present.
-- **Motion icons:** **2D stroke icons that draw on.** Use `StrokeIcon` (30 glyphs, 24-grid) from `templates/motion-kit/motion-kit.jsx` with a 1.1–1.6 stroke, the same colour as the adjacent text, and a 0.35 sub-path lag. Grey resting icons darken as their row reveals. No 3D coins, textured tiles or icons overlaid on coins. Competitor and partner logos (Seamless AI) stay 2D with a simple pop; unknown competitors are pastel tiles with a large question mark.
+- **Motion icons:** **2D stroke icons that draw on.** Use `StrokeIcon` (40 glyphs, 24-grid) from `templates/motion-kit/motion-kit.jsx` with a 1.1–1.6 stroke, the same colour as the adjacent text, and a 0.35 sub-path lag. New with the UpLead episode: `download receipt close filter list plus lock undo sequence`. Grey resting icons darken as their row reveals. No 3D coins, textured tiles or icons overlaid on coins. Competitor and partner logos (Seamless AI, UpLead) stay 2D with a simple entrance; unknown competitors are pastel tiles with a large question mark.
+- **Icons sit bare:** no circle or tile behind a stroke icon, except a person avatar or a status badge such as the Red glass X or a plus join.
 - No icon font, no PNG icons, no emoji.
 - **Logos:** `assets/logo/prospeo-wordmark.svg` and `assets/logo/prospeo-mark.svg`. Minimum sizes: wordmark 40px tall at 1080p, tile 96px. Never recolour, outline or rotate the mark.
 
@@ -72,6 +90,8 @@ Prospeo is a B2B sales-intelligence platform: find and enrich verified contact d
   - `animations-v3.jsx` and `tweaks-panel.jsx` provide the timeline engine and the Tweaks panel.
   - `Sample B, I, P–Z *.dc.html` + `sample-*.jsx` are the approved samples.
   - `Longform reference legacy.dc.html` is the original v0.4 kit (soft cards, textured tiles, plates, cue map), kept as reference with its superseded rules flagged.
+- `templates/motion-artifact/`: scene sources for the UpLead episode graphics built in a Claude Motion artifact (`README.md`, `scenes.json`, `base.css`, `shared.js`, `score.js`, `scene-*.js`). Their After Effects builds are in `after-effects/src/`.
+- `motion-vocabulary.md`: the words a motion request uses and what each one produces.
 - `after-effects/`:
   - `lib/prospeo-ae-runtime.jsx` is the shared runtime, and `src/*.build.jsx` holds the per-sample builds.
   - `tools/assemble.js` and `EXPORT.md` hold the export recipe and gotchas.
