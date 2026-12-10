@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "stage": "final",
+ "look": "The Prospeo motion kit, as their design system defines it: fullscreen cards centred on a transparent ground (the editor lays them over speaker footage), white glass (white 72-84%, 24px blur, 2px white gradient edge, 32-40px radius) or black glass (black 25%, white text), General Sans from the user's own font files (GeneralSans-Regular for stats, GeneralSans-Medium for labels at -2%), ink text with t3 captions, 2D stroke icons that draw on with a 0.35 sub-path lag, Initials on the blue find tint, Verified pills on phone-a with phone-g text, red only for the primary CTA and punchline numbers, house ease cubic-bezier(0.6,0,0,1), cards enter 24px over 0.4s and exit with an 8px drop over 0.25s, inner elements rise 56px over 0.65s, cascades top to bottom, no bounces, no idle loops, no stamps, no title bars. Four versions of 'UpLead verifies the data at the moment you export' for the user to choose from (their words: 'create all of the above as different versions for me to choose from').",
+ "palettes": [
+  [
+   "#ffffff",
+   "#ff0000",
+   "#0f0f10",
+   "#1fa855"
+  ]
+ ],
+ "theirs": 1,
+ "width": 1920,
+ "height": 1080,
+ "fps": 60,
+ "background": "transparent",
+ "fonts": {
+  "sans": "plus-jakarta-sans"
+ },
+ "scenes": [
+  {
+   "id": "record",
+   "name": "Contact record",
+   "dur": 8,
+   "desc": "Version 1: a white-glass contact card with masked email and phone; the cursor clicks Export and both values reveal with green Verified pills."
+  },
+  {
+   "id": "list",
+   "name": "Verified list",
+   "dur": 8,
+   "desc": "Version 2: contacts arrive into a growing white-glass list; on export each row's check draws on top to bottom while the verified count rolls up."
+  },
+  {
+   "id": "headline",
+   "name": "Message card",
+   "dur": 8,
+   "desc": "Version 3: a black-glass card; the line snaps in word by word over two lines, then a Verified pill rises beneath."
+  },
+  {
+   "id": "chain",
+   "name": "Export chain",
+   "dur": 8,
+   "desc": "Version 4: three glass pills chained by white lines that draw on: Contacts, Export, Verified."
+  },
+  {
+   "id": "sprawl",
+   "name": "Tool sprawl",
+   "dur": 20.9,
+   "desc": "Tool sprawl (Pipeline), rebuilt from the user's AE export: UpLead list, Email sender with an extra subscription, contacts.csv hand-off, field mapping where two fields don't line up, then the UpLead, Email sender and Dialer lineup growing invoice, contract and renewal pills."
+  },
+  {
+   "id": "filters",
+   "name": "Filters, list, export",
+   "dur": 6,
+   "desc": "Lower third for 'You set your filters, build your list, and export it': three white-glass boxes (Set filters, Build list, Export) cascade in, joined by black-glass plus circles that overlap each join."
+  },
+  {
+   "id": "pricelt",
+   "name": "Price (lower third)",
+   "dur": 7,
+   "desc": "Lower third for 'A hundred and seventy contacts for ninety-nine dollars works out at about fifty-eight cents each': a black-glass bar with the UpLead logo grows as 170 contacts, $99 plan and the red $0.58 per contact land, the last with a price-hit shake."
+  },
+  {
+   "id": "pricefloat",
+   "name": "Price (fullscreen)",
+   "dur": 7,
+   "desc": "Fullscreen version of the same line: a wall of mini contact cards fills the screen, $99 lands in the middle as the wall parts to make room, then $0.58 per contact takes over in red, the wall clears and one contact stays beside the price."
+  },
+  {
+   "id": "rollover",
+   "name": "Credits don't roll over",
+   "dur": 11,
+   "desc": "Fullscreen for 'the credits don't roll over… the other half goes to waste at the end of the cycle'. Three versions in one segment, picked by RO_VARIANT at the top of the scene: A credit meter (half the segments used, the unused half chips away red), B month to month (May drains to 500, the unused 500 is stopped before June), C cycle countdown (500 unused credits drop to 0 at the end of the cycle)."
+  },
+  {
+   "id": "commit",
+   "name": "Commit to a full year",
+   "dur": 4.5,
+   "desc": "Floating graphic for 'Commit to a full year', right of the speaker. Version B, chosen by the user: a one-line black glass box with rounded corners (not a pill), 'Commit to a [calendar] full year'; the calendar starts as a skeleton, its twelve month boxes fill in one by one, then a red lock badge rises in the centre of the calendar and clicks shut. Text in General Sans Medium. A (calendar tile) and C (month strip) remain selectable via CM_VARIANT."
+  },
+  {
+   "id": "bounce",
+   "name": "Bounced email, credit back",
+   "dur": 5,
+   "desc": "Floating graphic for 'If an email bounces, you get the credit back into your account automatically'. Version A, chosen by the user (B notification swap and C return arrow remain selectable via BO_VARIANT): contact card (white glass: a person silhouette on a pastel tint beside the work email, which gets a red X as it bounces, then the credit balance rolls 499 to 500 with a green +1 credit back pill), B notification swap (one-line black glass box: 'Email bounced' with a red badge rolls over to 'Credit back, automatically', the envelope becomes a coin and the badge turns green), C return arrow (text only: 'If an email bounces', a return arrow draws on beside a large '+1 credit', then 'back in your account, automatically')."
+  },
+  {
+   "id": "nofeat",
+   "name": "No sequencing, no dialer",
+   "dur": 5,
+   "desc": "Floating graphic for 'There's no email sequencing. There's no call dialer built-in'. Version A, chosen by the user (B remains selectable via NF_VARIANT). Per the design system, stroke icons sit bare, with no circle backgrounds behind them. A feature card (black glass, UpLead header, Email sequencing and Call dialer rows each get a Red glass X and a strike-through as they're named), B struck-out boxes (two stacked black glass boxes, each crossed out with a soft red line, dimmed, with a red X badge on its icon)."
+  },
+  {
+   "id": "nocall",
+   "name": "After UpLead… can't email or call",
+   "dur": 7.5,
+   "desc": "Floating, no boxes, for one paragraph: 'After UpLead gives you a contact, you can't email or call your contacts inside of the platform'. Version A opens with 'After [UpLead logo] UpLead gives you a contact' rising in word by word at the centre, which slides up into a header at 2.8 s as the crossed-out icons and lines come in below (beats shifted +3 s). Version A chosen by the user (B remains selectable via NC_VARIANT). A crossed-out icons (big email and phone stroke icons draw on, each gets a Red glass X that buzzes in, then 'Can't email or call / your contacts inside the platform'), B struck-out words ('You can't' / [icon] Email / [icon] Call in large type, each struck through in muted red and dimmed as it's said, then 'your contacts inside the platform')."
+  },
+  {
+   "id": "convos",
+   "name": "+14 conversations",
+   "dur": 7,
+   "desc": "Floating graphic for 'For a sales rep making a hundred dials a day, that's fourteen more conversations with the same list, and the same effort'. Version B (dial grid) chosen by the user; A and C remain selectable via CV_VARIANT. A stat card (black glass: phone '100 dials a day', +14 counting beside 'more conversations', then Same list and Same effort check pills on their words), B dial grid (black glass: 100 dots tick in as the dials, 14 light up green as +14 counts, then Same list / Same effort checks), C typographic (no box: '100 dials a day', a large +14 more conversations, then light Same list / Same effort pills)."
+  },
+  {
+   "id": "finder",
+   "name": "Just a lead finder",
+   "dur": 6,
+   "desc": "Fullscreen title for 'UpLead is just a lead finder. Not an all-in-one tool.' White type over footage with the UpLead logo and three black glass icon boxes (email, call, sequencer) inline. Layout A (centred two lines) chosen by the user; the boxes and 'tool.' follow 'all-in-one' in the same 70 ms word cascade with no pause. B and C remain selectable via FD_VARIANT: A centred two lines, B left-aligned editorial with 'a lead finder.' set large, C centred with larger captioned boxes (Email, Calls, Sequences). Words rise in a few milliseconds apart; each box's icon draws on as it rises."
+  },
+  {
+   "id": "type",
+   "name": "Typewriter box",
+   "dur": 5,
+   "desc": "No dialogue: a reusable typewriter text in a centred black glass box. The text types on one character at a time (20 per second), no cursor. The box is sized to the full line from the moment it enters and never moves; the text types into it left to right. Edit TW_TEXT to change the line and the box resizes to fit it."
+  }
+ ]
+}

@@ -10,10 +10,14 @@ If creating visual artifacts (slides, mocks, throwaway prototypes, etc), copy as
 For YouTube motion graphics, start from `templates/motion-kit/`:
 - Read `Motion Kit.dc.html` (the rules) and pick the closest approved sample to duplicate.
 - Copy `motion-kit.jsx`, `animations-v3.jsx`, `tweaks-panel.jsx`, `support.js` and `assets/` alongside it.
-- Follow the house curve `cubic-bezier(0.6, 0, 0, 1)` and use white or black glass.
+- Follow the house curve `cubic-bezier(0.6, 0, 0, 1)` and use white or black glass. Red glass is the tag or badge for a bad state, and "no boxes" sets white text and icons straight on the footage (see `readme.md`).
 - Use 2D stroke icons that draw on.
 - Keep lower thirds centred, and put floating graphics beside the speaker.
 - Previews use the Footage backdrop.
+
+Read `motion-vocabulary.md` for the words a motion request uses (layout, surface, named effects, bracket notation) and what each one produces.
+
+For a graphic built in a Claude Motion artifact instead of the React kit, start from `templates/motion-artifact/`: its `README.md` lists the approved UpLead episode graphics, their scene sources and their After Effects builds.
 
 When the user asks to "export to jsx", follow `after-effects/EXPORT.md`. Use the runtime in `after-effects/lib/` and the assembler in `after-effects/tools/assemble.js`. Preview frames use the Transparent backdrop.
 

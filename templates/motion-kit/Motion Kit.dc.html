@@ -83,6 +83,48 @@
         <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50">General Sans: labels and titles at 500 with −2% tracking; big stats at 400 (regular); capitalise single-word verdicts (BUY / SKIP). Typing reveals pause between phrases. Word reveals snap with no opacity easing.</div>
       </div>
 
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Red glass</span>
+        <div style="display:flex;gap:14px;align-items:center;background:#3A3D3F;border-radius:12px;padding:16px 18px">
+          <div style="width:44px;height:44px;box-sizing:border-box;border-radius:999px;background:#3D1517;color:#FFB3B5;border:1.5px solid rgba(255,0,0,.35);box-shadow:0 1px 2px rgba(15,15,16,.08),0 8px 20px rgba(0,0,0,.22);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="26" height="26" style="display:block"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></path></svg></div>
+          <div style="width:44px;height:44px;box-sizing:border-box;border-radius:999px;background:linear-gradient(180deg,#FFF1F1,#FFDFE1);color:#D80125;border:1.5px solid rgba(216,1,37,.28);box-shadow:0 1px 2px rgba(15,15,16,.06),0 8px 20px rgba(216,1,37,.18);display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="26" height="26" style="display:block"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></path></svg></div>
+          <span style="font:500 15px/1 Inter,sans-serif;color:#FF6B6E">Soft red</span>
+          <span style="display:block;width:56px;height:4px;border-radius:4px;background:#C2474B"></span>
+        </div>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:6px">
+          <span><b style="font-weight:500;color:#0F0F10">Red glass (dark)</b>: fill <code style="font-family:ui-monospace,monospace">#3D1517</code>, content <code style="font-family:ui-monospace,monospace">#FFB3B5</code>, a 1.5px border <code style="font-family:ui-monospace,monospace">rgba(255,0,0,.35)</code>. The tag or badge for something bad (an X, a cost tag, a lock) on black glass or straight on footage.</span>
+          <span><b style="font-weight:500;color:#0F0F10">Red glass (light)</b>: gradient <code style="font-family:ui-monospace,monospace">#FFF1F1</code> → <code style="font-family:ui-monospace,monospace">#FFDFE1</code>, content <code style="font-family:ui-monospace,monospace">#D80125</code>, a 1.5px border <code style="font-family:ui-monospace,monospace">rgba(216,1,37,.28)</code>. The same badge on white glass.</span>
+          <span>On black glass, a figure that turns bad may use soft red <code style="font-family:ui-monospace,monospace">#FF6B6E</code>; strike lines use muted red <code style="font-family:ui-monospace,monospace">#C2474B</code>; positive marks use <code style="font-family:ui-monospace,monospace">#5FD48C</code>.</span>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Text reveals · cascade, fill animator, typewriter</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:6px">
+          <span><b style="font-weight:500;color:#0F0F10">Word cascade</b>: each word rises 40px with a fade, 70ms after the one before.</span>
+          <span><b style="font-weight:500;color:#0F0F10">Fill animator</b>: each word starts in a colour, usually red, and fades to white over 0.3s, starting 0.12s into its rise. In AE: a Fill Color text animator.</span>
+          <span><b style="font-weight:500;color:#0F0F10">Typewriter</b>: 20 characters a second, no cursor. The box is at full size from the first frame and never moves.</span>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">Haptic · red tint flash</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:6px">
+          <span><b style="font-weight:500;color:#0F0F10">Haptic</b> is the price-hit shake (7px, 3 cycles, 0.42s) on anything that turns bad: a badge, a figure or a whole row.</span>
+          <span><b style="font-weight:500;color:#0F0F10">Red tint flash</b>: with the haptic, a soft red rounded highlight comes in behind the row over 0.15s and fades over 0.7s.</span>
+          <span><b style="font-weight:500;color:#0F0F10">Strike-out</b>: a muted red line draws left to right through the label and the label dims.</span>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
+        <span style="font-size:22px;font-weight:500">No box · bare icons</span>
+        <div style="font:400 15px/1.55 Inter,sans-serif;color:#494D50;display:flex;flex-direction:column;gap:6px">
+          <span>Text and stroke icons may sit straight on the footage with no card: white, with a soft text shadow <code style="font-family:ui-monospace,monospace">0 2 14</code> at 35% black.</span>
+          <span>Stroke icons sit bare, with no circle or tile behind them. A person avatar or a status badge (the Red glass X, a plus join) is the exception.</span>
+          <span>New graphics bring logos and badges in with position and opacity only, no scale.</span>
+        </div>
+      </div>
+
       <div style="background:#0F0F10;color:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px">
         <span style="font-size:22px;font-weight:500">Never</span>
         <div style="font:400 15px/1.55 Inter,sans-serif;color:#C9CDD0;display:flex;flex-direction:column;gap:6px">
@@ -128,6 +170,25 @@
       <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
         <a href="Sample U - Seamless good fit.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">U · AE export (Bar)</span><span style="font-size:20px;font-weight:500">Seamless good fit</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Three criteria chained to a Seamless AI box with a green check.</span></a>
         <a href="Sample V - Better options.dc.html" style="text-decoration:none;background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">V · AE export</span><span style="font-size:20px;font-weight:500">Better options</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Black glass at 25%, white text, pastel mystery logos with question marks.</span></a>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <span style="font:500 13px/1 Inter,sans-serif;color:#5D6265;letter-spacing:0.06em;text-transform:uppercase">UpLead episode · built in Claude Motion</span>
+      <p style="margin:0;font:400 14px/1.5 Inter,sans-serif;color:#494D50;max-width:760px">These have no template page here. Scene sources are in <code style="font-family:ui-monospace,monospace;color:#0F0F10">templates/motion-artifact/</code> and AE builds in <code style="font-family:ui-monospace,monospace;color:#0F0F10">after-effects/src/</code>.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Fullscreen · AE export v3</span><span style="font-size:20px;font-weight:500">Verified list</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Six contacts; Export is pressed, green checks land row by row, then a bracket labelled VERIFIED.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Fullscreen · AE export v5</span><span style="font-size:20px;font-weight:500">Tool sprawl (Pipeline)</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Five beats over 20.9s, from an UpLead list to a three-tool lineup growing invoice, contract and renewal pills.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Lower third · AE export v1</span><span style="font-size:20px;font-weight:500">Filters, list, export</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Three equal white-glass boxes joined by black-glass plus circles.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Fullscreen · AE export v1</span><span style="font-size:20px;font-weight:500">Price per contact</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">A wall of mini contact cards parts for $99, then clears to one contact beside $0.58 per contact. No box.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Fullscreen · AE export v1</span><span style="font-size:20px;font-weight:500">Credits don't roll over</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">A ten-segment credit meter: the unused half turns soft red, chips away and buzzes.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Floating · AE export v3</span><span style="font-size:20px;font-weight:500">Commit to a full year</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">One-line black-glass box. Twelve month boxes fill, then a Red glass lock clicks shut.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Floating · AE export v1</span><span style="font-size:20px;font-weight:500">Bounced email, credit back</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">The email row gets a Red glass X, a haptic and a red tint flash; the credit balance rolls 499 to 500.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Floating · AE export v1</span><span style="font-size:20px;font-weight:500">No sequencing, no dialer</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">An UpLead card with two feature rows, each struck out with a Red glass X on its beat.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Floating · AE export v2</span><span style="font-size:20px;font-weight:500">Can't email or call</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">No box. A header line slides up; large email and phone icons each get a Red glass X.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Floating · AE export v1</span><span style="font-size:20px;font-weight:500">+14 conversations</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">100 dots tick in, 14 turn green as +14 counts up, then "Same list" and "Same effort".</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Fullscreen · AE export v1</span><span style="font-size:20px;font-weight:500">Just a lead finder</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">A two-line title with the logo and three inline icon boxes; every word uses the red fill animator.</span></div>
+        <div style="background:#FFFFFF;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px"><span style="font:500 12px/1 Inter,sans-serif;color:#5D6265">Centred template · AE export v4</span><span style="font-size:20px;font-weight:500">Typewriter box</span><span style="font:400 14px/1.5 Inter,sans-serif;color:#494D50">Text types into a black-glass box already at full size. No dialogue.</span></div>
       </div>
     </div>
   </section>
